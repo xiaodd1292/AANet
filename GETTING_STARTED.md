@@ -2,6 +2,7 @@
 
 ## Dataset settings
 
+```bash
 dataset_name/
 ├── bounding_box_train/     
 │   ├── 0001_c1s1_000001_01.jpg
@@ -18,7 +19,7 @@ dataset_name/
 │   ├── 0001_c3s2_000002_02.jpg
 │   ├── 0002_c4s2_000003_02.jpg
 │   └── ...
-
+```
 
 
 ## Training 
