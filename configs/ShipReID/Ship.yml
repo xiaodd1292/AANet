@@ -1,0 +1,7 @@
+_BASE_: ../Base-bagtricks.yml
+
+DATASETS:
+  NAMES: ("Ship",)
+  TESTS: ("Ship",)
+
+OUTPUT_DIR: logs/shipreid/bagtricks_R50

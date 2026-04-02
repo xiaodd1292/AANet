@@ -1,0 +1,33 @@
+# configs/Base-bagtricks-with-structural.yml
+
+_BASE_: Base-bagtricks.yml
+
+MODEL:
+  META_ARCHITECTURE: "BaselineWithStructuralMining"
+
+  USE_TEXT_FEATURES: True
+  TEXT_FEATURES_DIR: "./AANet/logs/preprocess/text_features/ship_text_features/text_features_onehot.pt"
+
+  STRUCTURAL_RELATION:
+    ENABLED: True
+    NUM_STRIPES: 6
+    WEIGHT_H: 1.0
+    WEIGHT_W: 0.0
+    WEIGHT: 0.01
+    USE_TEXT_FEATURES: True
+
+  TEMPORAL_ASSOCIATION:
+    ENABLED: True
+    INSTANCE_LIBRARY_PATH: "./AANet/logs/preprocess/instance_libraries/ship_instance_library/instance_library.pt"
+    NUM_STRIPES_LIST: [ 2, 4, 6 ]
+    NUM_VIEWS: 4
+    WEIGHT: 0.1
+
+  HEADS:
+    POOL_LAYER: "GlobalAvgPool"
+    WITH_BNNECK: True
+    NECK_FEAT: "after"
+
+INPUT:
+  SIZE_TRAIN: [192, 384]
+  SIZE_TEST: [192, 384]

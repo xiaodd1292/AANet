@@ -1,0 +1,11 @@
+# Ship-with-structural.yml
+
+_BASE_: ../Base-bagtricks-with-structural.yml
+
+DATASETS:
+  NAMES: ("Ship",)
+  TESTS: ("Ship",)
+
+
+
+OUTPUT_DIR: "logs/shipreid/bagtricks_R50_with_structural"
